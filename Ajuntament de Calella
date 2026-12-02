@@ -1,1 +1,251 @@
+<!DOCTYPE HTML>
+<!--
+	Helios by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Ajuntament de Calella · Mireia Itchart</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="assets/css/custom.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="no-sidebar is-preload">
+		<div id="page-wrapper">
 
+			<!-- Header -->
+				<div id="header">
+
+					<!-- Inner -->
+						<div class="inner">
+							<header>
+                               <h1 id="logo">
+                                <a href="index.html">
+                                  <img src="images/Itchartpng.png" alt="Itchart" />
+                                </a>
+                               </h1>
+                            </header>
+						</div>
+
+					<!-- Nav -->
+						<nav id="nav">
+							<ul>
+        <li><a href="index.html#banner">Inicio</a></li>
+        <li><a href="index.html#projects">Proyectos</a></li>
+        <li><a href="index.html#estudio">Estudio</a></li>
+        <li><a href="index.html#services">Servicios</a></li>
+        <li><a href="index.html#contact">Contacto</a></li>
+</ul>
+						</nav>
+
+				</div>
+
+			<!-- Main -->
+				<div class="wrapper style1">
+
+					<div class="container">
+						<article id="main" class="special">
+  <header>
+    <h2>Ajuntament de Calella</h2>
+    <p>Renovación en espacio público - Calella</p>
+  </header>
+
+  <span class="image featured ajuntament-hero">
+  <img src="images/AC-1.jpg"
+       alt="Ajuntament de Calella"
+       loading="lazy"
+       decoding="async" />
+</span>
+
+  <div class="row fila-concepto-ficha">
+    <div class="col-6 col-12-mobile">
+      <h3>Concepto</h3>
+        <p> El encargo consistió en el desarrollo de una propuesta de mobiliario a medida para los espacios de recepción y atención al ciudadano del Ayuntamiento de Calella, con el objetivo de mejorar su funcionalidad y reforzar la identidad visual del espacio.</p>
+        <p> El proyecto contempló el diseño y desarrollo de diferentes elementos de mobiliario, adaptados a las necesidades de uso de cada zona.</p>
+        <p> La intervención se desarrolló en consonancia con la propuesta gráfica realizada por otra profesional, integrando sus criterios cromáticos y visuales en el diseño del mobiliario para conseguir un conjunto coherente y con una identidad propia.</p>
+        <p> La optimización de materiales, acabados y soluciones constructivas permitió ajustar la propuesta al presupuesto disponible, buscando un equilibrio entre funcionalidad, estética, durabilidad y viabilidad económica.</p>
+        <p> El resultado es un espacio institucional renovado, de líneas contemporáneas, que transmite cercanía y profesionalidad, en el que el mobiliario actúa como elemento integrador entre la arquitectura y la identidad corporativa.</p> 
+    </div>
+
+
+<div class="col-6 col-12-mobile col-ficha">
+  <div class="ficha-proyecto">
+    <h3>Ficha del proyecto</h3>
+    <ul>
+      <li><strong>Proyecto:</strong> RECEPCIÓN AYUNTAMIENTO</li>
+      <li><strong>Año de realización:</strong> 2018</li>
+      <li><strong>Ubicación:</strong> 08370 Calella, Barcelona</li>
+      <li><strong>Cliente:</strong> Administración pública</li>
+      <li><strong>Uso del espacio:</strong> Recepción y atención ciudadana</li>
+      <li><strong>Superficie:</strong> 58'70 m²</li>
+      <li><strong>Estado previo:</strong> Espacio existente a reformar</li>
+      <li class="bloque">
+        <strong>Trabajos realizados:</strong>
+        <ul>
+          <li>Selección de materiales y acabados</li>
+          <li>Diseño de mobiliario a medida</li>
+          <li>Dirección y seguimiento de obra</li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</div>
+</div>
+
+
+<section class="galeria">
+<h3>Galería</h3>
+
+<div class="row">
+  <div class="col-6 col-12-mobile">
+    <span class="image fit">
+      <img src="images/AC-1.jpg"
+           alt="Ajuntament de Calella"
+           loading="lazy"
+           decoding="async" />
+    </span>
+  </div>
+  <div class="col-6 col-12-mobile">
+    <span class="image fit">
+      <img src="images/AC-2.jpg"
+           alt="Ajuntament de Calella"
+           loading="lazy"
+           decoding="async" />
+    </span>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-6 col-12-mobile">
+    <span class="image fit">
+      <img src="images/AC-3.jpg"
+           alt="Ajuntament de Calella"
+           loading="lazy"
+           decoding="async" />
+    </span>
+  </div>
+  <div class="col-6 col-12-mobile">
+    <span class="image fit">
+      <img src="images/AC-4.jpg"
+           alt="Ajuntament de Calella"
+           loading="lazy"
+           decoding="async" />
+    </span>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-6 col-12-mobile">
+    <span class="image fit">
+      <img src="images/AC-5.jpg"
+           alt="Ajuntament de Calella"
+           loading="lazy"
+           decoding="async" />
+    </span>
+  </div>
+  <div class="col-6 col-12-mobile">
+    <span class="image fit">
+      <img src="images/AC-6.jpg"
+           alt="Ajuntament de Calella"
+           loading="lazy"
+           decoding="async" />
+    </span>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-6 col-12-mobile">
+    <span class="image fit">
+      <img src="images/AC-7.jpg"
+           alt="Ajuntament de Calella"
+           loading="lazy"
+           decoding="async" />
+    </span>
+  </div>
+</div>
+</section>
+
+</article>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer -->
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+
+                <section id="contact" class="contact">
+
+                    <header class="major" style="text-align:left;">
+                        <h2>Contacto</h2>
+                        <hr />
+                        <p>¿Hablamos sobre tu proyecto?</p>
+                    </header>
+
+<p class="contact-extra">
+  Interiorismo residencial, comercial y hotelero.<br>
+  Proyectos presenciales y a distancia.
+</p>
+
+                    <p class="contact-info">
+                        <span class="icon solid fa-phone"></span>
+                        <strong>+34 659 88 14 65</strong><br>
+
+                        <span class="icon solid fa-envelope"></span>
+                        <a href="mailto:mireiaitchart@hotmail.com">
+                            mireiaitchart@hotmail.com
+                        </a><br>
+
+                        <span class="icon solid fa-map-marker-alt"></span>
+                        Calella (Barcelona)
+                    </p>
+
+                    <ul class="icons contact-social">
+                        <li>
+                            <a href="https://instagram.com/mireiaitchart.interiors"
+                               class="icon brands fa-instagram">
+                                <span class="label">Instagram</span>
+                            </a>
+                        </li>
+                    </ul>
+
+                </section>
+
+                <div class="copyright">
+                    <ul class="menu">
+                        <li>&copy; Mireia Itchart. All rights reserved.</li>
+                        <li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+</div> 
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.dropotron.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
