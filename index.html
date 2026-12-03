@@ -346,7 +346,7 @@ if (projectsScroll) {
         startX = e.clientX;
         startScrollLeft = projectsScroll.scrollLeft;
 
-        // projectsScroll.setPointerCapture(e.pointerId);
+        projectsScroll.setPointerCapture(e.pointerId);
     });
 
     projectsScroll.addEventListener('pointermove', (e) => {
