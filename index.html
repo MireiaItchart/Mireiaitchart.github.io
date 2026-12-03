@@ -325,63 +325,68 @@
 
 <script>
 const projectsScroll = document.querySelector('.projects-scroll');
-
-let isDragging = false;
-let startX = 0;
-let startScrollLeft = 0;
-let moved = false;
+const scrollHint = document.querySelector('.projects-scroll-hint');
 
 if (projectsScroll) {
+    let isDragging = false;
+    let moved = false;
+    let startX = 0;
+    let startScrollLeft = 0;
 
-    projectsScroll.querySelectorAll('img, a').forEach(element => {
-        element.setAttribute('draggable', 'false');
+    projectsScroll.querySelectorAll('img, a').forEach(el => {
+        el.draggable = false;
     });
 
-    projectsScroll.addEventListener('pointerdown', (e) => {
+    projectsScroll.addEventListener('pointerdown', e => {
+        if (e.pointerType !== 'mouse' || e.button !== 0) return;
         isDragging = true;
         moved = false;
-
-        projectsScroll.classList.add('dragging');
-
         startX = e.clientX;
         startScrollLeft = projectsScroll.scrollLeft;
-
-        projectsScroll.setPointerCapture(e.pointerId);
     });
 
-    projectsScroll.addEventListener('pointermove', (e) => {
+    window.addEventListener('pointermove', e => {
         if (!isDragging) return;
 
         const distance = e.clientX - startX;
 
         if (Math.abs(distance) > 5) {
             moved = true;
-            e.preventDefault();
+            projectsScroll.classList.add('dragging');
         }
 
-        projectsScroll.scrollLeft = startScrollLeft - distance;
-    });
-
-    projectsScroll.addEventListener('pointerup', (e) => {
-        isDragging = false;
-        projectsScroll.classList.remove('dragging');
-
-        if (projectsScroll.hasPointerCapture(e.pointerId)) {
-            projectsScroll.releasePointerCapture(e.pointerId);
-        }
-    });
-
-    projectsScroll.addEventListener('pointercancel', () => {
-        isDragging = false;
-        projectsScroll.classList.remove('dragging');
-    });
-
-    projectsScroll.addEventListener('click', (e) => {
         if (moved) {
+            e.preventDefault();
+            projectsScroll.scrollLeft = startScrollLeft - distance;
+        }
+    });
+
+    function stopDragging() {
+        isDragging = false;
+        projectsScroll.classList.remove('dragging');
+    }
+
+    window.addEventListener('pointerup', stopDragging);
+    window.addEventListener('pointercancel', stopDragging);
+
+    projectsScroll.addEventListener('click', e => {
+        if (moved && e.detail !== 0) {
             e.preventDefault();
             e.stopPropagation();
         }
+        moved = false;
     }, true);
+
+    if (scrollHint) {
+        scrollHint.style.cursor = 'pointer';
+
+        scrollHint.addEventListener('click', () => {
+            projectsScroll.scrollBy({
+                left: projectsScroll.clientWidth * 0.75,
+                behavior: 'smooth'
+            });
+        });
+    }
 }
 </script>
 
